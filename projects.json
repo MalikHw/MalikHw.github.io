@@ -1,6 +1,19 @@
 {
   "projects": [
     {
+      "title": "Cheslan",
+      "description": "LAN/Bluetooth based chess game",
+      "borderColor": "#101827",
+      "gradient": "linear-gradient(145deg, #101827, #000)",
+      "buttons": [
+        {
+          "text": "Visit",
+          "url": "https://malikhw.github.io/cheslan",
+          "icon": "open_in_new"
+        }
+      ]
+    },
+    {
       "title": ".gmd ⇄ .gdlvl",
       "description": "Convert between gmd and gdlvl",
       "borderColor": "#a4c2fc",
