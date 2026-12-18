@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>???</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 1rem;
+    }
+
+    .card {
+      max-width: 700px;
+      width: 100%;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .message {
+      font-size: 1.7rem;
+      font-weight: 500;
+      line-height: 1.4;
+      color: #111;
+      margin-bottom: 2.5rem;
+    }
+
+    .btn-3d {
+      display: inline-block;
+      background-color: #f0f0f0;
+      color: #111;
+      font-size: 1.4rem;
+      font-weight: 500;
+      padding: 1rem 2.5rem;
+      border: 2px solid #222;
+      box-shadow: 0 8px 0 0 #222;
+      text-decoration: none;
+      transition: all 0.1s ease;
+    }
+
+    .btn-3d:hover {
+      background-color: #e6e6e6;
+    }
+
+    .btn-3d:active {
+      transform: translateY(8px);
+      box-shadow: 0 0 0 0 #222;
+    }
+
+    .btn-3d:focus-visible {
+      outline: 3px solid #111;
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 480px) {
+      .message {
+        font-size: 1.4rem;
+      }
+      .btn-3d {
+        font-size: 1.2rem;
+        padding: 0.9rem 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <p class="message">
+      So uh. Nothing's here?<br>
+      Wanna see my (MalikHw47) projects?
+    </p>
+    <a href="https://malikhw.me" class="btn-3d">I guess bro</a>
+  </div>
+</body>
+</html>
